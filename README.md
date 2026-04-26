@@ -1,5 +1,5 @@
 # Laporan Praktikum 1 Otomata
-## Token and Lexical Analyzer Berbasis Python
+## Token dan Lexical Analyzer Berbasis Python
 
 ### Anggota Kelompok 9
 | No | Nama                | NRP        |
@@ -697,7 +697,7 @@ Program berhasil menjalankan fungsi utamanya, yaitu membaca kode sumber dari pro
 
 Beberapa kelebihan yang dimiliki program ini cukup signifikan. Pertama, program mendukung **multi-bahasa pemrograman** dengan set keyword yang berbeda-beda, sehingga fleksibel digunakan untuk menganalisis kode Python, C/C++, maupun Java/JavaScript. Kedua, kemampuan **mendeteksi ekspresi matematika dan logika** secara otomatis per baris menggunakan regex merupakan fitur tambahan yang melampaui spesifikasi minimum soal. Ketiga, fitur **simpan CSV** memungkinkan hasil analisis diolah lebih lanjut menggunakan spreadsheet. Keempat, deteksi **error sederhana** seperti string dan komentar yang tidak ditutup memberikan nilai tambah dari sisi kualitas output.
 
-Di sisi lain, program ini juga memiliki beberapa keterbatasan yang perlu diakui. Analisis yang dilakukan hanya sebatas **lexical analysis**. Program belum mampu melakukan *parsing* (analisis sintaksis) maupun analisis semantik. Artinya, program tidak dapat mendeteksi kesalahan logika atau struktur kode yang lebih dalam. Selain itu, deteksi ekspresi matematika berbasis regex masih bersifat **heuristik**. Terdapat kemungkinan false positive untuk baris-baris tertentu yang memiliki pola serupa tetapi bukan ekspresi matematika secara semantik. Terakhir, tidak ada dukungan untuk literal string multi-baris seperti triple-quoted string pada Python (`"""..."""`).
+Di sisi lain, program ini juga memiliki beberapa keterbatasan yang perlu diakui. Analisis yang dilakukan hanya sebatas **lexical analysis**. Program belum mampu melakukan *parsing* (analisis sintaksis) maupun analisis semantik. Artinya, program tidak dapat mendeteksi kesalahan logika atau struktur kode yang lebih dalam. Selain itu, deteksi ekspresi matematika berbasis regex masih bersifat **heuristik**. Terdapat kemungkinan false positive untuk baris-baris tertentu yang memiliki pola serupa tetapi bukan ekspresi matematika secara semantik. Terakhir, masih belum ada dukungan untuk literal string multi-baris seperti triple-quoted string pada Python (`"""..."""`).
 
 ---
 
